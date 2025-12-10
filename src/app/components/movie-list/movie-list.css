@@ -1,0 +1,42 @@
+.movie-list{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px 0px;
+    background-color: black;
+}
+.movie-card{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 3px 3px;
+    background-color: #FEC606;
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    width: fit-content;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.movie-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 
+        0 0 20px 8px rgba(233, 237, 237, 0.7),
+        0 0 40px 20px rgba(233, 237, 237, 0.4);
+}
+img{
+    width:300px;
+    height: 400px;
+    object-fit: cover;
+}
+.movie-details{
+    text-align: center;
+    width: 200px;
+    padding: 5px;
+}
+h2{
+    color: black;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow:ellipsis
+}

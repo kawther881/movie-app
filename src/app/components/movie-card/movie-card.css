@@ -1,0 +1,40 @@
+.movie-container{
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    background-color: #FEC606;
+}
+
+img{
+    width: 220px;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+.details{
+    padding: 10px;
+    font-size:large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+label{
+    display: inline-block;
+    width: 180px;
+    color: rgba(205, 27, 27, 0.942);
+}
+
+button{
+    background-color: black;
+    color: #FEC606;
+    border-radius: 10px;
+    padding: 2px 10px;
+    cursor: pointer;
+}
+button:disabled{
+    background-color: grey;
+    color: darkgrey;
+    cursor: not-allowed;
+}
